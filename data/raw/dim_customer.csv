@@ -1,0 +1,251 @@
+customer_id,customer_segment,region
+1,Consumer,Madrid
+2,Collector,Cataluña
+3,Enthusiast,Cataluña
+4,Consumer,País Vasco
+5,Consumer,Galicia
+6,Bulk Buyer,Madrid
+7,Consumer,Madrid
+8,Enthusiast,Cataluña
+9,Consumer,Galicia
+10,Enthusiast,País Vasco
+11,Bulk Buyer,Cataluña
+12,Bulk Buyer,Galicia
+13,Collector,Castilla y León
+14,Consumer,Castilla y León
+15,Enthusiast,País Vasco
+16,Bulk Buyer,Valencia
+17,Collector,Cataluña
+18,Enthusiast,Castilla y León
+19,Collector,Madrid
+20,Consumer,Andalucía
+21,Consumer,Valencia
+22,Collector,Galicia
+23,Collector,Castilla y León
+24,Consumer,País Vasco
+25,Bulk Buyer,Galicia
+26,Consumer,Andalucía
+27,Consumer,Galicia
+28,Collector,Castilla y León
+29,Collector,Galicia
+30,Enthusiast,País Vasco
+31,Consumer,Madrid
+32,Enthusiast,Castilla y León
+33,Collector,Madrid
+34,Enthusiast,Castilla y León
+35,Consumer,Andalucía
+36,Collector,Andalucía
+37,Collector,Cataluña
+38,Collector,Valencia
+39,Enthusiast,País Vasco
+40,Collector,País Vasco
+41,Consumer,Galicia
+42,Enthusiast,Galicia
+43,Enthusiast,Cataluña
+44,Bulk Buyer,Andalucía
+45,Collector,País Vasco
+46,Enthusiast,País Vasco
+47,Collector,Castilla y León
+48,Consumer,Cataluña
+49,Consumer,Castilla y León
+50,Collector,Andalucía
+51,Collector,Madrid
+52,Enthusiast,Galicia
+53,Collector,Cataluña
+54,Bulk Buyer,Andalucía
+55,Bulk Buyer,Cataluña
+56,Collector,Cataluña
+57,Enthusiast,País Vasco
+58,Collector,País Vasco
+59,Bulk Buyer,Galicia
+60,Bulk Buyer,Valencia
+61,Enthusiast,Cataluña
+62,Bulk Buyer,Madrid
+63,Consumer,Castilla y León
+64,Consumer,Cataluña
+65,Enthusiast,Castilla y León
+66,Bulk Buyer,Galicia
+67,Consumer,Andalucía
+68,Bulk Buyer,Galicia
+69,Bulk Buyer,Galicia
+70,Collector,Galicia
+71,Consumer,País Vasco
+72,Consumer,País Vasco
+73,Collector,Castilla y León
+74,Collector,Madrid
+75,Collector,Andalucía
+76,Enthusiast,Andalucía
+77,Consumer,País Vasco
+78,Collector,Galicia
+79,Enthusiast,Galicia
+80,Consumer,Castilla y León
+81,Collector,Castilla y León
+82,Enthusiast,Cataluña
+83,Collector,Castilla y León
+84,Enthusiast,Galicia
+85,Consumer,Galicia
+86,Collector,Andalucía
+87,Consumer,Madrid
+88,Collector,Castilla y León
+89,Collector,Cataluña
+90,Consumer,Cataluña
+91,Consumer,Madrid
+92,Bulk Buyer,Castilla y León
+93,Consumer,Castilla y León
+94,Enthusiast,Cataluña
+95,Bulk Buyer,Galicia
+96,Enthusiast,Valencia
+97,Bulk Buyer,Cataluña
+98,Enthusiast,País Vasco
+99,Collector,Andalucía
+100,Collector,Andalucía
+101,Bulk Buyer,Madrid
+102,Enthusiast,Cataluña
+103,Consumer,Valencia
+104,Consumer,Galicia
+105,Enthusiast,Galicia
+106,Enthusiast,Madrid
+107,Consumer,País Vasco
+108,Consumer,Cataluña
+109,Consumer,Madrid
+110,Collector,Madrid
+111,Enthusiast,Valencia
+112,Bulk Buyer,Cataluña
+113,Enthusiast,País Vasco
+114,Bulk Buyer,Cataluña
+115,Bulk Buyer,Castilla y León
+116,Bulk Buyer,Cataluña
+117,Consumer,Madrid
+118,Bulk Buyer,Valencia
+119,Bulk Buyer,Andalucía
+120,Bulk Buyer,Castilla y León
+121,Consumer,País Vasco
+122,Consumer,Madrid
+123,Bulk Buyer,País Vasco
+124,Collector,Castilla y León
+125,Consumer,Cataluña
+126,Enthusiast,Cataluña
+127,Bulk Buyer,Cataluña
+128,Bulk Buyer,Cataluña
+129,Collector,Andalucía
+130,Enthusiast,Castilla y León
+131,Consumer,Andalucía
+132,Consumer,Madrid
+133,Consumer,Madrid
+134,Enthusiast,Cataluña
+135,Bulk Buyer,Andalucía
+136,Bulk Buyer,Cataluña
+137,Bulk Buyer,Madrid
+138,Enthusiast,Andalucía
+139,Consumer,Andalucía
+140,Collector,Castilla y León
+141,Bulk Buyer,Valencia
+142,Bulk Buyer,País Vasco
+143,Bulk Buyer,Cataluña
+144,Enthusiast,Valencia
+145,Enthusiast,Madrid
+146,Consumer,País Vasco
+147,Collector,Madrid
+148,Consumer,Galicia
+149,Bulk Buyer,Galicia
+150,Enthusiast,Madrid
+151,Consumer,Castilla y León
+152,Enthusiast,Madrid
+153,Consumer,País Vasco
+154,Enthusiast,Andalucía
+155,Consumer,Galicia
+156,Enthusiast,Galicia
+157,Consumer,Galicia
+158,Consumer,Andalucía
+159,Collector,Valencia
+160,Enthusiast,País Vasco
+161,Collector,Cataluña
+162,Collector,Andalucía
+163,Enthusiast,País Vasco
+164,Collector,Andalucía
+165,Collector,Castilla y León
+166,Consumer,Madrid
+167,Bulk Buyer,Galicia
+168,Consumer,Madrid
+169,Enthusiast,Galicia
+170,Collector,Cataluña
+171,Collector,Madrid
+172,Enthusiast,Valencia
+173,Collector,Cataluña
+174,Bulk Buyer,Castilla y León
+175,Collector,Galicia
+176,Consumer,País Vasco
+177,Collector,País Vasco
+178,Consumer,Cataluña
+179,Collector,Madrid
+180,Consumer,País Vasco
+181,Enthusiast,Valencia
+182,Collector,Galicia
+183,Enthusiast,País Vasco
+184,Collector,Cataluña
+185,Collector,Galicia
+186,Bulk Buyer,Valencia
+187,Consumer,Madrid
+188,Bulk Buyer,Castilla y León
+189,Collector,Madrid
+190,Consumer,Valencia
+191,Enthusiast,País Vasco
+192,Collector,Cataluña
+193,Bulk Buyer,Galicia
+194,Bulk Buyer,Galicia
+195,Consumer,Madrid
+196,Consumer,País Vasco
+197,Enthusiast,Galicia
+198,Consumer,Castilla y León
+199,Collector,Galicia
+200,Enthusiast,Andalucía
+201,Enthusiast,Madrid
+202,Collector,Valencia
+203,Consumer,Valencia
+204,Enthusiast,País Vasco
+205,Enthusiast,País Vasco
+206,Consumer,Valencia
+207,Bulk Buyer,Galicia
+208,Enthusiast,Cataluña
+209,Enthusiast,Castilla y León
+210,Enthusiast,Andalucía
+211,Consumer,Cataluña
+212,Collector,Castilla y León
+213,Bulk Buyer,Castilla y León
+214,Enthusiast,Valencia
+215,Enthusiast,Castilla y León
+216,Consumer,Andalucía
+217,Consumer,Castilla y León
+218,Bulk Buyer,Cataluña
+219,Enthusiast,Castilla y León
+220,Bulk Buyer,Valencia
+221,Collector,Castilla y León
+222,Enthusiast,Cataluña
+223,Consumer,País Vasco
+224,Enthusiast,Andalucía
+225,Collector,Valencia
+226,Consumer,Castilla y León
+227,Collector,Valencia
+228,Bulk Buyer,País Vasco
+229,Collector,Madrid
+230,Consumer,Valencia
+231,Enthusiast,Galicia
+232,Collector,Madrid
+233,Consumer,Galicia
+234,Bulk Buyer,Valencia
+235,Collector,Andalucía
+236,Consumer,Andalucía
+237,Enthusiast,Valencia
+238,Consumer,País Vasco
+239,Bulk Buyer,Madrid
+240,Enthusiast,Valencia
+241,Bulk Buyer,Madrid
+242,Collector,Galicia
+243,Collector,País Vasco
+244,Consumer,País Vasco
+245,Collector,Galicia
+246,Collector,País Vasco
+247,Bulk Buyer,Valencia
+248,Bulk Buyer,País Vasco
+249,Collector,Galicia
+250,Enthusiast,Cataluña

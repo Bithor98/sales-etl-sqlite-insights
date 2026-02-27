@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_cost,unit_price
+1,Hoodie Oversize,Apparel,18.0,39.99
+2,T-Shirt Premium,Apparel,7.5,19.99
+3,Poster 3D A2,Merch,6.0,24.99
+4,Poster 3D A3,Merch,4.0,18.99
+5,Sticker Pack,Merch,0.8,5.99
+6,Mug Anime,Merch,2.2,12.99
+7,Cap Street,Apparel,5.0,16.99
+8,Phone Case,Accessories,2.5,14.99
+9,Gym Bottle,Accessories,3.0,15.99
+10,Tote Bag,Accessories,2.0,11.99
