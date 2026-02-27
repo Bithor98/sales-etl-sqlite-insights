@@ -42,6 +42,7 @@ AI was used as a **productivity accelerator**, not as a black box.
 
 ## 📂 Project Structure
 
+```
 project-5-sales-etl/
 ├─ data/
 │ ├─ raw/ # Generated raw data
@@ -61,7 +62,7 @@ project-5-sales-etl/
 ├─ main.py # Pipeline orchestrator
 ├─ requirements.txt
 └─ README.md
-
+```
 
 ---
 
